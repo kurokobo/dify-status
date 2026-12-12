@@ -826,3 +826,12 @@
 {"check_id": "indexing_pro", "timestamp": "2026-12-12T22:45:43Z", "status": "up", "response_time_ms": -1, "message": "Uploaded, will check indexing status in the next cycle", "provisional": true}
 {"check_id": "webhook_pro", "timestamp": "2026-12-12T22:31:10Z", "status": "up", "response_time_ms": 111, "message": "Processed", "provisional": false}
 {"check_id": "webhook_pro", "timestamp": "2026-12-12T22:45:49Z", "status": "up", "response_time_ms": -1, "message": "Triggered, will check execution status in the next cycle", "provisional": true}
+{"check_id": "web_ui", "timestamp": "2026-12-12T23:01:13Z", "status": "up", "response_time_ms": 503, "message": "HTTP 200", "provisional": false}
+{"check_id": "api", "timestamp": "2026-12-12T23:01:14Z", "status": "up", "response_time_ms": 442, "message": "HTTP 200", "provisional": false}
+{"check_id": "sandbox", "timestamp": "2026-12-12T23:01:14Z", "status": "up", "response_time_ms": 508, "message": "HTTP 200", "provisional": false}
+{"check_id": "plugin", "timestamp": "2026-12-12T23:01:18Z", "status": "up", "response_time_ms": 3496, "message": "HTTP 200", "provisional": false}
+{"check_id": "retrieve", "timestamp": "2026-12-12T23:01:20Z", "status": "up", "response_time_ms": 2481, "message": "HTTP 200", "provisional": false}
+{"check_id": "indexing_pro", "timestamp": "2026-12-12T22:45:43Z", "status": "up", "response_time_ms": 1000, "message": "Completed", "provisional": false}
+{"check_id": "indexing_pro", "timestamp": "2026-12-12T23:01:20Z", "status": "up", "response_time_ms": -1, "message": "Uploaded, will check indexing status in the next cycle", "provisional": true}
+{"check_id": "webhook_pro", "timestamp": "2026-12-12T22:45:49Z", "status": "up", "response_time_ms": 78, "message": "Processed", "provisional": false}
+{"check_id": "webhook_pro", "timestamp": "2026-12-12T23:01:26Z", "status": "up", "response_time_ms": -1, "message": "Triggered, will check execution status in the next cycle", "provisional": true}
