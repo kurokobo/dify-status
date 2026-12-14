@@ -2,36 +2,36 @@
   "web_ui": {
     "consecutive_failures": 0,
     "incident_reported": false,
-    "last_timestamp": "2026-12-14T00:01:14Z"
+    "last_timestamp": "2026-12-14T00:15:45Z"
   },
   "api": {
     "consecutive_failures": 0,
     "incident_reported": false,
-    "last_timestamp": "2026-12-14T00:01:15Z"
+    "last_timestamp": "2026-12-14T00:15:46Z"
   },
   "sandbox": {
     "consecutive_failures": 0,
     "incident_reported": false,
-    "last_timestamp": "2026-12-14T00:01:16Z"
+    "last_timestamp": "2026-12-14T00:15:46Z"
   },
   "plugin": {
     "consecutive_failures": 0,
     "incident_reported": false,
-    "last_timestamp": "2026-12-14T00:01:19Z"
+    "last_timestamp": "2026-12-14T00:15:49Z"
   },
   "retrieve": {
-    "consecutive_failures": 1,
+    "consecutive_failures": 0,
     "incident_reported": false,
-    "last_timestamp": "2026-12-14T00:01:43Z"
+    "last_timestamp": "2026-12-14T00:15:52Z"
   },
   "indexing_pro": {
     "consecutive_failures": 0,
     "incident_reported": false,
-    "last_timestamp": "2026-12-13T23:45:47Z"
+    "last_timestamp": "2026-12-14T00:01:44Z"
   },
   "webhook_pro": {
     "consecutive_failures": 0,
     "incident_reported": false,
-    "last_timestamp": "2026-12-13T23:45:48Z"
+    "last_timestamp": "2026-12-14T00:01:44Z"
   }
 }
