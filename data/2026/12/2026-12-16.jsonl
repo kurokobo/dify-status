@@ -484,3 +484,12 @@
 {"check_id": "indexing_pro", "timestamp": "2026-12-16T13:15:43Z", "status": "up", "response_time_ms": -1, "message": "Uploaded, will check indexing status in the next cycle", "provisional": true}
 {"check_id": "webhook_pro", "timestamp": "2026-12-16T13:01:07Z", "status": "up", "response_time_ms": 77, "message": "Processed", "provisional": false}
 {"check_id": "webhook_pro", "timestamp": "2026-12-16T13:16:01Z", "status": "up", "response_time_ms": -1, "message": "Triggered, will check execution status in the next cycle", "provisional": true}
+{"check_id": "web_ui", "timestamp": "2026-12-16T13:30:46Z", "status": "up", "response_time_ms": 1302, "message": "HTTP 200", "provisional": false}
+{"check_id": "api", "timestamp": "2026-12-16T13:30:46Z", "status": "down", "response_time_ms": 408, "message": "HTTP 503 (expected 200)", "provisional": false}
+{"check_id": "sandbox", "timestamp": "2026-12-16T13:30:46Z", "status": "down", "response_time_ms": 413, "message": "HTTP 503 (expected 200)", "provisional": false}
+{"check_id": "plugin", "timestamp": "2026-12-16T13:30:47Z", "status": "down", "response_time_ms": 330, "message": "HTTP 503 (expected 200)", "provisional": false}
+{"check_id": "retrieve", "timestamp": "2026-12-16T13:30:47Z", "status": "down", "response_time_ms": 346, "message": "HTTP 503 (expected 200)", "provisional": false}
+{"check_id": "indexing_pro", "timestamp": "2026-12-16T13:15:43Z", "status": "down", "response_time_ms": -1, "message": "Status check failed: HTTP 503", "provisional": false}
+{"check_id": "indexing_pro", "timestamp": "2026-12-16T13:30:48Z", "status": "up", "response_time_ms": -1, "message": "Uploaded, will check indexing status in the next cycle", "provisional": true}
+{"check_id": "webhook_pro", "timestamp": "2026-12-16T13:16:01Z", "status": "up", "response_time_ms": 110, "message": "Processed", "provisional": false}
+{"check_id": "webhook_pro", "timestamp": "2026-12-16T13:31:03Z", "status": "up", "response_time_ms": -1, "message": "Triggered, will check execution status in the next cycle", "provisional": true}
