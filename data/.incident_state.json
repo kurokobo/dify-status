@@ -2,36 +2,36 @@
   "web_ui": {
     "consecutive_failures": 0,
     "incident_reported": false,
-    "last_timestamp": "2026-12-20T20:45:35Z"
+    "last_timestamp": "2026-12-20T21:00:55Z"
   },
   "api": {
     "consecutive_failures": 0,
     "incident_reported": false,
-    "last_timestamp": "2026-12-20T20:45:36Z"
+    "last_timestamp": "2026-12-20T21:00:55Z"
   },
   "sandbox": {
     "consecutive_failures": 0,
     "incident_reported": false,
-    "last_timestamp": "2026-12-20T20:45:36Z"
+    "last_timestamp": "2026-12-20T21:00:56Z"
   },
   "plugin": {
     "consecutive_failures": 0,
     "incident_reported": false,
-    "last_timestamp": "2026-12-20T20:45:40Z"
+    "last_timestamp": "2026-12-20T21:00:59Z"
   },
   "retrieve": {
     "consecutive_failures": 0,
     "incident_reported": false,
-    "last_timestamp": "2026-12-20T20:45:51Z"
+    "last_timestamp": "2026-12-20T21:01:08Z"
   },
   "indexing_pro": {
-    "consecutive_failures": 4,
-    "incident_reported": true,
-    "last_timestamp": "2026-12-20T20:15:46Z"
+    "consecutive_failures": 0,
+    "incident_reported": false,
+    "last_timestamp": "2026-12-20T20:45:51Z"
   },
   "webhook_pro": {
     "consecutive_failures": 0,
     "incident_reported": false,
-    "last_timestamp": "2026-12-20T20:15:48Z"
+    "last_timestamp": "2026-12-20T20:45:58Z"
   }
 }
